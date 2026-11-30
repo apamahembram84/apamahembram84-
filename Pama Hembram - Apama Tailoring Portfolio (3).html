@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pama Hembram | Apama Tailoring — Ayanavaram, Chennai-23 (Since 2015)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- QRious Client-Side QR Code Generator Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: {
+              DEFAULT: '#6E1423',
+              dark: '#4D0C17',
+              light: '#8F1D30'
+            },
+            emerald: {
+              deep: '#115E3B',
+              light: '#197D50'
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F1D98A',
+              dark: '#A8861B'
+            },
+            cream: {
+              DEFAULT: '#FDF9F2',
+              card: '#FFFDF9',
+              warm: '#F6EDE0'
+            },
+            ink: '#24191C'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-cream text-ink font-sans antialiased selection:bg-maroon selection:text-white overflow-x-hidden">
+
+  <!-- One-Tap Floating Mobile Download Button (Auto-removed in exported index.html) -->
+  <div id="mobile-export-fab" data-export-exclude="true" class="fixed bottom-5 left-5 z-40">
+    <button type="button" onclick="downloadCleanPortfolioHtml()" class="inline-flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-emerald-deep hover:bg-emerald-light text-white text-xs sm:text-sm font-bold shadow-2xl border-2 border-gold/70 hover:-translate-y-0.5 transition-all">
+      <span class="w-7 h-7 rounded-xl bg-gold text-ink flex items-center justify-center shrink-0">
+        <i class="fa-solid fa-file-arrow-down text-sm"></i>
+      </span>
+      <span>Save index.html</span>
+    </button>
+  </div>
+
+  <!-- Toast Notification Banner (No alert() used) -->
+  <div id="toast-notification" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 translate-y-2 opacity-0">
+    <div class="flex items-center gap-3 px-5 py-3.5 rounded-2xl bg-ink text-white shadow-2xl border border-gold/40 text-sm font-medium">
+      <span class="w-7 h-7 rounded-full bg-emerald-deep text-gold-light flex items-center justify-center shrink-0">
+        <i class="fa-solid fa-check text-xs"></i>
+      </span>
+      <span id="toast-message">Action completed!</span>
+    </div>
+  </div>
+
+  <!-- Top Cultural Greeting Strip -->
+  <div class="bg-maroon-dark text-white text-xs sm:text-sm py-2.5 px-4 text-center border-b border-gold/30">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+      <span class="px-2.5 py-0.5 rounded-full bg-gold text-ink font-extrabold text-[11px] uppercase tracking-widest">"JOHAR"</span>
+      <span class="font-medium text-cream/95">Apama Tailoring • Ayanavaram, Chennai-23 • Custom Ladies' &amp; Baby Dresses Since 2015</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-maroon/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-maroon to-maroon-light text-gold flex items-center justify-center shadow-md border border-gold/40 group-hover:scale-105 transition-transform">
+            <i class="fa-solid fa-scissors text-lg"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-serif text-xl sm:text-2xl font-bold text-maroon tracking-tight leading-none">Pama Hembram</span>
+              <span class="hidden sm:inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-deep/10 text-emerald-deep border border-emerald-deep/20">Since 2015</span>
+            </div>
+            <p class="text-xs text-ink/70 font-medium mt-0.5">Apama Tailoring • Ayanavaram, Chennai-23</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ink/80">
+          <a href="#about" class="hover:text-maroon transition-colors">About Me</a>
+          <a href="#design-work" class="hover:text-maroon transition-colors">Design Work</a>
+          <a href="#digital-journey" class="hover:text-maroon transition-colors">Digital Journey</a>
+          <a href="#social-connect" class="hover:text-maroon transition-colors">Social Connect</a>
+          <a href="#qr-generator" class="hover:text-maroon transition-colors">Shop QR</a>
+          <a href="#order-form-section" class="hover:text-maroon transition-colors">Custom Order</a>
+        </nav>
+
+        <!-- Header CTAs -->
+        <div class="flex items-center gap-2.5">
+          <a href="#order-form-section" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full bg-maroon hover:bg-maroon-dark text-white text-xs sm:text-sm font-semibold shadow-md hover:shadow-lg transition-all">
+            <i class="fa-solid fa-wand-magic-sparkles text-gold"></i>
+            <span>Order Now</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl text-maroon hover:bg-cream-warm transition-colors">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cream-card border-b border-maroon/15 px-4 pt-2 pb-5 space-y-1.5 shadow-xl">
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-ink hover:bg-cream-warm hover:text-maroon">About Me</a>
+      <a href="#design-work" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-ink hover:bg-cream-warm hover:text-maroon">Design Work Showcase</a>
+      <a href="#digital-journey" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-ink hover:bg-cream-warm hover:text-maroon">My Digital Life Journey By Olitun</a>
+      <a href="#social-connect" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-ink hover:bg-cream-warm hover:text-maroon">Facebook &amp; Instagram Connect</a>
+      <a href="#qr-generator" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-ink hover:bg-cream-warm hover:text-maroon">Shop QR Code Generator</a>
+      <a href="#order-form-section" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-ink hover:bg-cream-warm hover:text-maroon">Custom Stitching Inquiry</a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="home" class="relative pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden">
+    <!-- Decorative Radial Accents -->
+    <div class="absolute -top-20 -right-20 w-96 h-96 rounded-full bg-gold/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 -left-20 w-80 h-80 rounded-full bg-emerald-deep/10 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Hero Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white border border-gold/50 shadow-sm">
+            <span class="px-2.5 py-0.5 rounded-full bg-maroon text-gold text-xs font-extrabold tracking-widest">"JOHAR"</span>
+            <span class="text-xs sm:text-sm font-semibold text-emerald-deep">Warm Traditional Greetings</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-extrabold text-ink leading-[1.12]">
+            <span class="text-maroon block">Pama Hembram</span>
+            <span class="text-lg sm:text-xl lg:text-2xl font-sans font-medium text-ink/75 block mt-2">
+              (Also known as <strong class="text-maroon font-semibold">Apama Hembram</strong>)
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg lg:text-xl text-ink/85 font-medium leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Specialist in All Types of Ladies Dress, Baby Dress, Blouses, Salwars, Kurtis &amp; School Uniforms — <span class="text-maroon font-bold">Apama Tailoring, Ayanavaram, Chennai-23 (Since 2015)</span>
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#order-form-section" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-maroon hover:bg-maroon-dark text-white font-bold text-sm sm:text-base shadow-lg shadow-maroon/25 hover:-translate-y-0.5 transition-all">
+              <i class="fa-solid fa-scissors text-gold"></i>
+              <span>Order Now</span>
+            </a>
+            <a href="#design-work" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-white hover:bg-cream-warm text-maroon font-bold text-sm sm:text-base border-2 border-maroon/20 shadow-sm hover:-translate-y-0.5 transition-all">
+              <i class="fa-solid fa-gem text-emerald-deep"></i>
+              <span>Explore Designs</span>
+            </a>
+          </div>
+
+          <!-- Quick Trust & Direct Contact Strip -->
+          <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-4 sm:gap-6 text-xs sm:text-sm text-ink/80">
+            <a href="tel:+919566349519" class="inline-flex items-center gap-2 font-semibold hover:text-maroon transition-colors">
+              <span class="w-8 h-8 rounded-full bg-maroon/10 text-maroon flex items-center justify-center">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              <span>+91 9566349519</span>
+            </a>
+            <a href="https://wa.me/919566349519" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-semibold hover:text-emerald-deep transition-colors">
+              <span class="w-8 h-8 rounded-full bg-emerald-deep/10 text-emerald-deep flex items-center justify-center">
+                <i class="fa-brands fa-whatsapp text-base"></i>
+              </span>
+              <span>WhatsApp Direct</span>
+            </a>
+            <span class="inline-flex items-center gap-2 font-semibold">
+              <span class="w-8 h-8 rounded-full bg-gold/20 text-gold-dark flex items-center justify-center">
+                <i class="fa-solid fa-location-dot"></i>
+              </span>
+              <span>Ayanavaram, Chennai-23</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Visual Boutique Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl bg-gradient-to-br from-maroon via-maroon-dark to-[#380810] text-white p-7 sm:p-9 shadow-2xl border-2 border-gold/50 relative overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-gold/10 pointer-events-none"></div>
+            <div class="flex items-center justify-between border-b border-white/15 pb-5 mb-6">
+              <div>
+                <p class="text-[11px] uppercase tracking-widest text-gold font-bold">Established 2015</p>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-0.5">Apama Tailoring</h2>
+              </div>
+              <div class="w-14 h-14 rounded-2xl bg-gold/20 border border-gold/40 flex items-center justify-center text-gold text-2xl">
+                <i class="fa-solid fa-crown"></i>
+              </div>
+            </div>
+
+            <!-- Decorative Couture Illustration -->
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-5 mb-6 flex items-center justify-center">
+              <svg class="w-40 h-32" viewBox="0 0 180 140" fill="none" aria-hidden="true">
+                <!-- Traditional Silk Lehenga & Blouse Silhouette -->
+                <path d="M68 20L52 34L62 42L68 36V52H112V36L118 42L128 34L112 20H98C96 27 84 27 82 20H68Z" fill="#D4AF37" stroke="#FFFDF9" stroke-width="1.8"/>
+                <path d="M68 52H112L140 122H40L68 52Z" fill="#115E3B" stroke="#D4AF37" stroke-width="2.5"/>
+                <path d="M48 104H132" stroke="#D4AF37" stroke-width="3" stroke-dasharray="5 3"/>
+                <path d="M43 114H137" stroke="#F1D98A" stroke-width="2"/>
+                <line x1="80" y1="52" x2="66" y2="122" stroke="#D4AF37" stroke-width="1" opacity="0.6"/>
+                <line x1="90" y1="52" x2="90" y2="122" stroke="#D4AF37" stroke-width="1" opacity="0.6"/>
+                <line x1="100" y1="52" x2="114" y2="122" stroke="#D4AF37" stroke-width="1" opacity="0.6"/>
+              </svg>
+            </div>
+
+            <ul class="space-y-2.5 text-sm text-cream/90 mb-6">
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-check text-gold"></i>
+                <span>Custom Bridal &amp; Designer Saree Blouses</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-check text-gold"></i>
+                <span>Baby Frocks, Pattu Pavadai &amp; Kids' Wear</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-check text-gold"></i>
+                <span>Salwars, Kurtis, School Uniforms &amp; Accessories</span>
+              </li>
+            </ul>
+
+            <a href="https://wa.me/919566349519?text=Johar%20Pama%20Hembram!%20I%20would%20like%20to%20inquire%20about%20custom%20stitching%20at%20Apama%20Tailoring." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl bg-[#25D366] hover:bg-[#1EBE5D] text-ink font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-colors">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>Book Stitching on WhatsApp (9566349519)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT ME SECTION -->
+  <section id="about" class="py-16 sm:py-24 bg-white border-y border-maroon/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <!-- Left Master Tailor Profile Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl bg-cream p-7 sm:p-9 border border-maroon/15 shadow-md space-y-6">
+            <div class="flex items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-maroon to-emerald-deep text-gold font-serif text-3xl font-bold flex items-center justify-center shadow-md shrink-0">
+                PH
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-deep">Founder &amp; Master Tailor</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink">Pama Hembram</h3>
+                <p class="text-xs text-ink/70 font-medium">(Apama Hembram • Apama Tailoring)</p>
+              </div>
+            </div>
+
+            <blockquote class="p-4 rounded-2xl bg-white border-l-4 border-gold text-sm text-ink/85 italic leading-relaxed shadow-sm">
+              "Johar! Since opening Apama Tailoring in Ayanavaram, Chennai-23 in 2015, my goal has been simple: every woman, girl, and baby deserves garments stitched with precision, soft comfort, and heartfelt care."
+            </blockquote>
+
+            <div class="grid grid-cols-2 gap-3 pt-1">
+              <div class="p-4 rounded-2xl bg-white border border-maroon/10 text-center">
+                <p class="font-serif text-2xl sm:text-3xl font-extrabold text-maroon">10+</p>
+                <p class="text-xs font-semibold text-ink/70 mt-1">Years Since 2015</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-white border border-maroon/10 text-center">
+                <p class="font-serif text-2xl sm:text-3xl font-extrabold text-emerald-deep">100%</p>
+                <p class="text-xs font-semibold text-ink/70 mt-1">Custom Fitted</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Specialization Details -->
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-emerald-deep">About Me &amp; Craftsmanship</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-ink mt-1">
+              Dedicated to Custom Ladies' &amp; Children's Tailoring in Chennai-23
+            </h2>
+          </div>
+
+          <p class="text-base text-ink/80 leading-relaxed">
+            I am <strong class="text-maroon font-semibold">Pama Hembram</strong> (also known as <strong class="text-ink font-semibold">Apama Hembram</strong>), founder of <strong class="text-maroon font-semibold">Apama Tailoring</strong> in <strong class="text-ink font-semibold">Ayanavaram, Chennai-23</strong>. Operating since 2015, I specialize in crafting bespoke outfits tailored to individual measurements, fabric textures, and occasion needs.
+          </p>
+
+          <p class="text-base text-ink/80 leading-relaxed">
+            Whether you need an intricately embroidered bridal saree blouse, comfortable daily-wear cotton kurtis and salwars, traditional silk pattu pavadais, ruffled party frocks for babies, neatly tailored school uniforms, or handmade matching hair accessories, every stitch is finished with boutique precision.
+          </p>
+
+          <!-- 4 Core Pillars -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-cream border border-maroon/10 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-maroon text-gold flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-ruler-combined"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-ink">Precision Custom Fit</h4>
+                <p class="text-xs text-ink/70 mt-1">Exact body measurements for blouses, salwars, and kurtis with clean inner finishing.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-cream border border-maroon/10 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-emerald-deep text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-baby"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-ink">Gentle Baby &amp; Kids' Wear</h4>
+                <p class="text-xs text-ink/70 mt-1">Soft cotton inner linings for baby frocks, pattu pavadais, and growing children.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-cream border border-maroon/10 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-gold-dark text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-ink">School Uniforms &amp; Daily Wear</h4>
+                <p class="text-xs text-ink/70 mt-1">Durable reinforced seams and exact school pattern compliance for girls' uniforms.</p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-cream border border-maroon/10 flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-maroon text-gold flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-ribbon"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-sm text-ink">Handmade Fabric Accessories</h4>
+                <p class="text-xs text-ink/70 mt-1">Coordinated velvet scrunchies, gold bows, and saree blouse tassels.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ONE-TAP MOBILE PUBLISH & DOWNLOAD CARD (Auto-removed in exported index.html) -->
+      <div id="mobile-publish-guide-card" data-export-exclude="true" class="mt-10 rounded-3xl bg-gradient-to-r from-emerald-deep via-[#0E4D30] to-maroon-dark text-white p-6 sm:p-9 shadow-2xl border-2 border-gold/60">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+          <div class="lg:col-span-7 space-y-3">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold text-ink text-[11px] font-extrabold uppercase tracking-wider">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <span>One-Tap Mobile Publishing Helper</span>
+            </span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white">
+              Ready to Publish Your Website from Your Phone?
+            </h3>
+            <p class="text-xs sm:text-sm text-cream/90 leading-relaxed">
+              Tap <strong class="text-gold-light">Download index.html</strong> to save a clean, customer-ready copy of your portfolio (including any Facebook &amp; Instagram links you saved above) straight to your phone's <strong class="text-white">Downloads</strong> folder.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs">
+              <div class="p-3 rounded-2xl bg-white/10 border border-white/15">
+                <p class="font-bold text-gold-light mb-0.5"><i class="fa-solid fa-bolt mr-1"></i> Option 1: Tiiny.host (Fastest)</p>
+                <p class="text-cream/80">Open <strong>tiiny.host</strong> in Chrome, pick <strong>index.html</strong> from Downloads, and tap Publish.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-white/10 border border-white/15">
+                <p class="font-bold text-gold-light mb-0.5"><i class="fa-brands fa-github mr-1"></i> Option 2: GitHub Pages (Free)</p>
+                <p class="text-cream/80">Upload <strong>index.html</strong> to a new repository and enable <strong>Pages</strong> in Settings.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col items-stretch gap-3">
+            <button type="button" onclick="downloadCleanPortfolioHtml()" class="py-4 px-6 rounded-2xl bg-gold hover:bg-gold-light text-ink font-extrabold text-sm sm:text-base shadow-xl hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5">
+              <i class="fa-solid fa-download text-lg"></i>
+              <span>Download index.html</span>
+            </button>
+            <a href="https://tiiny.host" target="_blank" rel="noopener noreferrer" class="py-3 px-5 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs sm:text-sm border border-white/25 transition-colors flex items-center justify-center gap-2">
+              <i class="fa-solid fa-arrow-up-right-from-square text-gold"></i>
+              <span>Open Tiiny.host to Upload</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 & 6. INTERACTIVE CUSTOM STITCHING INQUIRY FORM + FACEBOOK & INSTAGRAM CONNECTION SECTION -->
+  <section id="order-form-section" class="py-16 sm:py-24 bg-[#241418] text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Left Column: Interactive Facebook & Instagram Connection Section + Direct Contact -->
+        <div id="social-connect" class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">Stay Connected Online</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1">
+              Facebook &amp; Instagram Connection
+            </h2>
+            <p class="text-sm text-cream/80 mt-2 leading-relaxed">
+              Follow Pama Hembram's tailoring reels, learning journey, and daily updates, or save and share your direct social profile links below.
+            </p>
+          </div>
+
+          <!-- Primary Facebook & Instagram Connection Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <a id="primary-fb-link" href="https://www.facebook.com/search/top?q=Apama%27s%20Unique%20Life" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-[#1877F2]/20 hover:bg-[#1877F2]/35 border border-[#1877F2]/50 flex items-center gap-3.5 transition-all group">
+              <div class="w-11 h-11 rounded-xl bg-[#1877F2] text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
+                <i class="fa-brands fa-facebook-f text-lg"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-bold text-white">Facebook Page</p>
+                <p id="fb-status-text" class="text-[11px] text-cream/75 truncate">Apama's Unique Life</p>
+              </div>
+            </a>
+
+            <a id="primary-ig-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-pink-500/15 hover:bg-pink-500/30 border border-pink-400/40 flex items-center gap-3.5 transition-all group">
+              <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] text-white flex items-center justify-center shrink-0 shadow-md group-hover:scale-105 transition-transform">
+                <i class="fa-brands fa-instagram text-xl"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-bold text-white">Instagram Reels</p>
+                <p id="ig-status-text" class="text-[11px] text-cream/75 truncate">@pamahembram</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Digital Channels Cards -->
+          <div class="p-5 rounded-3xl bg-white/5 border border-white/15 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-gold">Featured Digital Channels</h3>
+              <button type="button" id="open-social-modal-btn" class="px-3 py-1.5 rounded-xl bg-gold hover:bg-gold-light text-ink font-bold text-xs transition-colors flex items-center gap-1.5">
+                <i class="fa-solid fa-pen-to-square"></i>
+                <span>Edit &amp; Save Social Links</span>
+              </button>
+            </div>
+
+            <div class="space-y-2.5">
+              <a href="https://www.facebook.com/search/top?q=Apama%27s%20Unique%20Life" target="_blank" rel="noopener noreferrer" class="p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-between transition-colors">
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-[#1877F2]/25 text-[#60A5FA] flex items-center justify-center">
+                    <i class="fa-brands fa-facebook"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-white">Apama's Unique Life</p>
+                    <p class="text-[11px] text-cream/65">Tailoring Showcase &amp; Daily Creations</p>
+                  </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold"></i>
+              </a>
+
+              <a href="https://www.facebook.com/search/top?q=Pama%27s%20Learning%20Hub" target="_blank" rel="noopener noreferrer" class="p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-between transition-colors">
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-emerald-deep/40 text-emerald-300 flex items-center justify-center">
+                    <i class="fa-solid fa-book-open"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-white">Pama's Learning Hub</p>
+                    <p class="text-[11px] text-cream/65">Digital Skills &amp; Craftsmanship Notes</p>
+                  </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold"></i>
+              </a>
+
+              <a href="https://www.youtube.com/results?search_query=Apama+-s4u" target="_blank" rel="noopener noreferrer" class="p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-between transition-colors">
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-xl bg-maroon-light/50 text-gold-light flex items-center justify-center">
+                    <i class="fa-solid fa-video"></i>
+                  </span>
+                  <div>
+                    <p class="text-sm font-semibold text-white">Apama -s4u</p>
+                    <p class="text-[11px] text-cream/65">Video Reels &amp; Tailoring Highlights</p>
+                  </div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs text-gold"></i>
+              </a>
+            </div>
+
+            <!-- One-Click Copy & Share Buttons -->
+            <div class="pt-2 grid grid-cols-2 gap-2.5">
+              <button type="button" id="copy-contact-btn" class="py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold flex items-center justify-center gap-2 transition-colors">
+                <i class="fa-regular fa-copy text-gold"></i>
+                <span>Copy Contact Card</span>
+              </button>
+              <button type="button" id="share-portfolio-btn" class="py-2.5 px-3 rounded-xl bg-emerald-deep hover:bg-emerald-light text-white text-xs font-semibold flex items-center justify-center gap-2 transition-colors">
+                <i class="fa-solid fa-share-nodes text-gold"></i>
+                <span>Share Portfolio</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Direct Contact Details Card -->
+          <div class="p-5 rounded-3xl bg-white/5 border border-white/15 space-y-3 text-sm">
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-location-dot text-gold w-5 text-center"></i>
+              <span>Ayanavaram, Chennai - 600023, Tamil Nadu</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-phone text-gold w-5 text-center"></i>
+              <a href="tel:+919566349519" class="font-semibold text-gold-light hover:underline">+91 9566349519</a>
+            </div>
+            <div class="flex items-center gap-3">
+              <i class="fa-solid fa-envelope text-gold w-5 text-center"></i>
+              <a href="mailto:apamahembram84@gmail.com" class="font-semibold text-white hover:text-gold break-all">apamahembram84@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Custom Stitching Inquiry Form -->
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl bg-cream-card text-ink p-6 sm:p-10 shadow-2xl border-2 border-gold/40">
+            <div class="mb-6">
+              <span class="text-xs font-bold uppercase tracking-widest text-maroon">Custom Stitching Inquiry</span>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1">Send Your Tailoring Details</h3>
+              <p class="text-xs sm:text-sm text-ink/70 mt-1">
+                Choose your garment type, enter measurements or design notes, and send directly to <strong class="text-maroon">Pama Hembram</strong> via WhatsApp (<span class="font-semibold">9566349519</span>) or Email (<span class="font-semibold">apamahembram84@gmail.com</span>).
+              </p>
+            </div>
+
+            <!-- Prepared Inquiry Action Box (Shown on submit) -->
+            <div id="inquiry-result-box" class="hidden mb-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-300 text-emerald-950 space-y-3">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-full bg-emerald-deep text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-base">Your Custom Stitching Inquiry is Ready!</h4>
+                  <p id="inquiry-summary-text" class="text-xs sm:text-sm text-emerald-900 mt-1 leading-relaxed"></p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a id="direct-whatsapp-submit" href="https://wa.me/919566349519" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-ink text-xs font-bold shadow-sm transition-colors">
+                  <i class="fa-brands fa-whatsapp text-base"></i>
+                  <span>Send via WhatsApp (9566349519)</span>
+                </a>
+                <a id="direct-email-submit" href="mailto:apamahembram84@gmail.com" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-maroon hover:bg-maroon-dark text-white text-xs font-bold shadow-sm transition-colors">
+                  <i class="fa-solid fa-envelope text-sm"></i>
+                  <span>Send via Email (apamahembram84@gmail.com)</span>
+                </a>
+              </div>
+            </div>
+
+            <form id="custom-stitching-form" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="client-name" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2">Your Full Name *</label>
+                  <input type="text" id="client-name" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/20 text-sm text-ink focus:outline-none focus:border-maroon focus:ring-2 focus:ring-maroon/15">
+                </div>
+                <div>
+                  <label for="client-phone" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2">Your Phone / WhatsApp *</label>
+                  <input type="tel" id="client-phone" required placeholder="e.g., 98765 43210" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/20 text-sm text-ink focus:outline-none focus:border-maroon focus:ring-2 focus:ring-maroon/15">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="garment-category" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2">Garment Type *</label>
+                  <select id="garment-category" required class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/20 text-sm text-ink focus:outline-none focus:border-maroon focus:ring-2 focus:ring-maroon/15">
+                    <option value="Ladies Blouse (Bridal / Designer)">Ladies Blouse (Bridal / Designer)</option>
+                    <option value="Salwar / Kurti Set">Salwar / Kurti Set</option>
+                    <option value="Baby & Girls Dress">Baby &amp; Girls' Dress (Frock / Pattu Pavadai)</option>
+                    <option value="School Uniform">Girls' School Uniform</option>
+                    <option value="Handmade Fabric Accessories">Handmade Fabric Accessories</option>
+                    <option value="Multiple / Custom Outfits">Multiple / Custom Outfits</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="delivery-date" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2">Preferred Delivery Date</label>
+                  <input type="date" id="delivery-date" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/20 text-sm text-ink focus:outline-none focus:border-maroon focus:ring-2 focus:ring-maroon/15">
+                </div>
+              </div>
+
+              <div>
+                <label for="measurements-notes" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2">Measurements &amp; Design Notes *</label>
+                <textarea id="measurements-notes" rows="4" required placeholder="Share measurements (bust, waist, length, sleeve), child's age, fabric type, or neckline style..." class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/20 text-sm text-ink focus:outline-none focus:border-maroon focus:ring-2 focus:ring-maroon/15"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-maroon hover:bg-maroon-dark text-white font-bold text-sm sm:text-base shadow-lg shadow-maroon/25 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2.5">
+                <i class="fa-solid fa-paper-plane text-gold"></i>
+                <span>Prepare &amp; Send Custom Stitching Inquiry</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BUILT-IN QR CODE GENERATOR SECTION -->
+      <div id="qr-generator" class="mt-14 pt-12 border-t border-white/15">
+        <div class="rounded-3xl bg-cream-card text-ink p-6 sm:p-10 shadow-2xl border-2 border-gold/50">
+          <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 pb-6 mb-8 border-b border-maroon/10">
+            <div>
+              <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-maroon/10 text-maroon text-xs font-bold uppercase tracking-wider">
+                <i class="fa-solid fa-qrcode"></i>
+                <span>Built-In Shop &amp; Tag QR Generator</span>
+              </span>
+              <h3 class="font-serif text-2xl sm:text-4xl font-bold text-ink mt-2">
+                Create Printable QR Codes for Apama Tailoring
+              </h3>
+              <p class="text-xs sm:text-sm text-ink/75 mt-1 max-w-2xl">
+                Generate instant, scannable QR codes for your shop counter in Ayanavaram, Chennai-23, clothing labels, or business cards. Download as a ready-to-print PNG card or print directly.
+              </p>
+            </div>
+            <div class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-cream border border-gold/50 text-xs font-semibold text-ink/80 self-start lg:self-center">
+              <i class="fa-solid fa-print text-maroon text-base"></i>
+              <span>Ready for Counter Standees &amp; Dress Tags</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left Controls Column -->
+            <div class="lg:col-span-7 space-y-6">
+              <!-- Quick-Select Preset Pills -->
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2.5">
+                  1. Choose Quick QR Destination
+                </label>
+                <div class="flex flex-wrap gap-2" role="group" aria-label="QR Code Destination Presets">
+                  <button type="button" data-qr-preset="portfolio" class="qr-preset-btn active px-3.5 py-2 rounded-xl text-xs font-bold bg-maroon text-white shadow-sm transition-all flex items-center gap-1.5">
+                    <i class="fa-solid fa-globe text-gold"></i>
+                    <span>Portfolio Website Link</span>
+                  </button>
+                  <button type="button" data-qr-preset="whatsapp" class="qr-preset-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-cream hover:bg-cream-warm text-ink border border-maroon/15 transition-all flex items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-emerald-deep text-sm"></i>
+                    <span>Direct WhatsApp Chat (9566349519)</span>
+                  </button>
+                  <button type="button" data-qr-preset="instagram" class="qr-preset-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-cream hover:bg-cream-warm text-ink border border-maroon/15 transition-all flex items-center gap-1.5">
+                    <i class="fa-brands fa-instagram text-[#DD2A7B] text-sm"></i>
+                    <span>Instagram Profile</span>
+                  </button>
+                  <button type="button" data-qr-preset="facebook" class="qr-preset-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-cream hover:bg-cream-warm text-ink border border-maroon/15 transition-all flex items-center gap-1.5">
+                    <i class="fa-brands fa-facebook text-[#1877F2] text-sm"></i>
+                    <span>Facebook Page</span>
+                  </button>
+                  <button type="button" data-qr-preset="custom" class="qr-preset-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-cream hover:bg-cream-warm text-ink border border-maroon/15 transition-all flex items-center gap-1.5">
+                    <i class="fa-solid fa-link text-maroon"></i>
+                    <span>Custom Link / Text</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Editable URL / Link Input -->
+              <div>
+                <label for="qr-url-input" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2">
+                  2. Website URL or Encoded Link (Paste your Netlify / GitHub / Canva URL here)
+                </label>
+                <div class="relative">
+                  <input type="text" id="qr-url-input" placeholder="https://apama-tailoring.netlify.app" class="w-full pl-4 pr-24 py-3.5 rounded-xl bg-cream border border-maroon/20 text-sm text-ink font-medium focus:outline-none focus:border-maroon focus:ring-2 focus:ring-maroon/15">
+                  <button type="button" id="qr-copy-link-btn" class="absolute right-2 top-1/2 -translate-y-1/2 px-3 py-1.5 rounded-lg bg-maroon/10 hover:bg-maroon hover:text-white text-maroon text-xs font-bold transition-colors flex items-center gap-1">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Shop Label & Color Theme Row -->
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-5">
+                <div class="sm:col-span-7">
+                  <label for="qr-label-input" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2">
+                    3. Card Subtitle Text
+                  </label>
+                  <input type="text" id="qr-label-input" value="Scan to Order — Apama Tailoring (Pama Hembram)" maxlength="65" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/20 text-sm text-ink focus:outline-none focus:border-maroon focus:ring-2 focus:ring-maroon/15">
+                </div>
+
+                <div class="sm:col-span-5">
+                  <label class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-2">
+                    4. QR Color Theme
+                  </label>
+                  <div class="grid grid-cols-3 gap-2" role="group" aria-label="QR Code Color Theme">
+                    <button type="button" data-qr-color="#7A1C34" class="qr-color-btn active py-2.5 px-2 rounded-xl border-2 border-maroon bg-cream text-xs font-bold text-ink flex flex-col items-center gap-1 transition-all">
+                      <span class="w-4 h-4 rounded-full bg-[#7A1C34] border border-black/10"></span>
+                      <span>Maroon</span>
+                    </button>
+                    <button type="button" data-qr-color="#1A1113" class="qr-color-btn py-2.5 px-2 rounded-xl border border-maroon/15 bg-cream text-xs font-bold text-ink flex flex-col items-center gap-1 transition-all">
+                      <span class="w-4 h-4 rounded-full bg-[#1A1113]"></span>
+                      <span>Black</span>
+                    </button>
+                    <button type="button" data-qr-color="#1E3A8A" class="qr-color-btn py-2.5 px-2 rounded-xl border border-maroon/15 bg-cream text-xs font-bold text-ink flex flex-col items-center gap-1 transition-all">
+                      <span class="w-4 h-4 rounded-full bg-[#1E3A8A]"></span>
+                      <span>Indigo</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="flex flex-wrap items-center gap-3 pt-2">
+                <button type="button" id="qr-download-png-btn" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-maroon hover:bg-maroon-dark text-white text-xs sm:text-sm font-bold shadow-lg shadow-maroon/20 hover:-translate-y-0.5 transition-all">
+                  <i class="fa-solid fa-download text-gold"></i>
+                  <span>Download PNG</span>
+                </button>
+                <button type="button" id="qr-print-card-btn" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-emerald-deep hover:bg-emerald-light text-white text-xs sm:text-sm font-bold shadow-md hover:-translate-y-0.5 transition-all">
+                  <i class="fa-solid fa-print text-gold"></i>
+                  <span>Print Shop Card</span>
+                </button>
+                <button type="button" id="qr-copy-full-btn" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-cream hover:bg-cream-warm text-ink border border-maroon/20 text-xs sm:text-sm font-bold transition-all">
+                  <i class="fa-regular fa-copy text-maroon"></i>
+                  <span>Copy QR Link</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Live Branded Shop QR Preview Card -->
+            <div class="lg:col-span-5 flex justify-center">
+              <div id="printable-shop-qr-card" class="w-full max-w-sm rounded-3xl bg-gradient-to-b from-cream via-white to-cream-warm p-6 sm:p-7 border-2 border-gold shadow-xl text-center space-y-4 relative">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-maroon text-gold text-[10px] font-extrabold uppercase tracking-widest">
+                  <span>"JOHAR" • Since 2015</span>
+                </div>
+
+                <div>
+                  <h4 class="font-serif text-2xl font-extrabold text-maroon leading-tight">Apama Tailoring</h4>
+                  <p class="text-xs font-bold text-ink/80 mt-0.5">Pama Hembram • Ayanavaram, Chennai-23</p>
+                </div>
+
+                <!-- QR Canvas Container -->
+                <div class="mx-auto w-52 h-52 sm:w-56 sm:h-56 p-3.5 rounded-2xl bg-white border-2 border-maroon/20 shadow-inner flex items-center justify-center relative">
+                  <canvas id="shop-qr-canvas" width="220" height="220" class="w-full h-full object-contain"></canvas>
+                  <div id="qr-fallback-box" class="hidden text-center p-3 text-xs text-ink/70">
+                    <i class="fa-solid fa-qrcode text-3xl text-maroon mb-2 block"></i>
+                    <span id="qr-fallback-text" class="break-all font-mono text-[10px]"></span>
+                  </div>
+                </div>
+
+                <div class="space-y-1.5 pt-1">
+                  <p id="qr-card-subtitle-preview" class="text-xs sm:text-sm font-bold text-ink leading-snug">
+                    Scan to Order — Apama Tailoring (Pama Hembram)
+                  </p>
+                  <div class="inline-flex items-center justify-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-deep/10 text-emerald-deep text-xs font-bold">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>9566349519</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 'Edit & Save Social Links' Modal -->
+  <div id="social-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="social-modal-title">
+    <div class="w-full max-w-md rounded-3xl bg-cream-card text-ink p-6 sm:p-8 shadow-2xl border-2 border-gold space-y-5">
+      <div class="flex items-center justify-between border-b border-maroon/10 pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-deep">Local Browser Storage</span>
+          <h3 id="social-modal-title" class="font-serif text-2xl font-bold text-ink">Edit &amp; Save Social Links</h3>
+        </div>
+        <button type="button" id="close-social-modal-btn" aria-label="Close Modal" class="w-9 h-9 rounded-full bg-cream hover:bg-cream-warm text-ink flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <p class="text-xs sm:text-sm text-ink/75 leading-relaxed">
+        Paste your exact Facebook Page URL and Instagram Profile URL below. They will be saved automatically in your browser and linked across your portfolio buttons and footer.
+      </p>
+
+      <div class="space-y-4">
+        <div>
+          <label for="modal-fb-input" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-1.5">
+            <i class="fa-brands fa-facebook text-[#1877F2] mr-1"></i> Facebook Page URL
+          </label>
+          <input type="url" id="modal-fb-input" placeholder="https://www.facebook.com/yourpage" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/20 text-sm text-ink focus:outline-none focus:border-maroon">
+        </div>
+
+        <div>
+          <label for="modal-ig-input" class="block text-xs font-bold uppercase tracking-wider text-ink/80 mb-1.5">
+            <i class="fa-brands fa-instagram text-[#DD2A7B] mr-1"></i> Instagram Profile URL
+          </label>
+          <input type="url" id="modal-ig-input" placeholder="https://www.instagram.com/yourusername" class="w-full px-4 py-3 rounded-xl bg-cream border border-maroon/20 text-sm text-ink focus:outline-none focus:border-maroon">
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-3 pt-2">
+        <button type="button" id="cancel-social-modal-btn" class="px-4 py-2.5 rounded-xl bg-cream hover:bg-cream-warm text-ink text-xs font-bold">
+          Cancel
+        </button>
+        <button type="button" id="save-social-modal-btn" class="px-5 py-2.5 rounded-xl bg-maroon hover:bg-maroon-dark text-white text-xs font-bold shadow-md">
+          Save &amp; Connect Links
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7. CLEAN FOOTER -->
+  <footer class="bg-[#180C0F] text-cream/80 py-10 border-t border-gold/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+      <div class="space-y-1.5">
+        <p class="font-serif text-xl sm:text-2xl font-bold text-white">
+          Pama Hembram <span class="text-gold text-sm font-sans font-semibold">• Apama Tailoring</span>
+        </p>
+        <p class="text-xs sm:text-sm text-cream/75">
+          Ayanavaram, Chennai-23 • Custom Ladies' &amp; Baby Dresses Since 2015
+        </p>
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 text-xs sm:text-sm pt-1">
+          <a href="tel:+919566349519" class="text-gold-light hover:underline font-semibold">
+            <i class="fa-solid fa-phone mr-1"></i>9566349519
+          </a>
+          <span class="text-white/30">|</span>
+          <a href="mailto:apamahembram84@gmail.com" class="text-white hover:text-gold transition-colors font-medium">
+            <i class="fa-solid fa-envelope mr-1 text-gold"></i>apamahembram84@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center md:items-end gap-3">
+        <div class="flex items-center gap-3">
+          <a id="footer-fb-icon" href="https://www.facebook.com/search/top?q=Apama%27s%20Unique%20Life" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-full bg-[#1877F2] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-md">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a id="footer-ig-icon" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-md">
+            <i class="fa-brands fa-instagram text-lg"></i>
+          </a>
+          <a href="https://wa.me/919566349519" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 9566349519" class="w-10 h-10 rounded-full bg-[#25D366] text-ink flex items-center justify-center hover:scale-110 transition-transform shadow-md">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+          </a>
+        </div>
+        <p class="text-xs text-cream/60">
+          "JOHAR" • &copy; <span id="footer-year">2026</span> Apama Tailoring. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    // Set current year dynamically
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    // Toast notification helper (replaces alert())
+    function showToast(message) {
+      const toast = document.getElementById('toast-notification');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      }, 10);
+      setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.classList.add('hidden'), 300);
+      }, 3000);
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Category Filter Tabs for Design Work Showcase
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const designItems = document.querySelectorAll('.design-item');
+
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const selectedFilter = tab.getAttribute('data-filter');
+
+        filterTabs.forEach(t => {
+          t.classList.remove('active', 'bg-maroon', 'text-white', 'shadow-md');
+          t.classList.add('bg-white', 'text-ink', 'border', 'border-maroon/15');
+        });
+        tab.classList.add('active', 'bg-maroon', 'text-white', 'shadow-md');
+        tab.classList.remove('bg-white', 'text-ink', 'border', 'border-maroon/15');
+
+        designItems.forEach(item => {
+          const itemCategories = item.getAttribute('data-category');
+          if (selectedFilter === 'all' || itemCategories.includes(selectedFilter)) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Pre-fill Custom Stitching Inquiry Form from Design Cards
+    function selectDesignForInquiry(designName, categoryValue) {
+      const garmentSelect = document.getElementById('garment-category');
+      const notesInput = document.getElementById('measurements-notes');
+      const orderSection = document.getElementById('order-form-section');
+
+      for (let i = 0; i < garmentSelect.options.length; i++) {
+        if (garmentSelect.options[i].value === categoryValue) {
+          garmentSelect.selectedIndex = i;
+          break;
+        }
+      }
+
+      notesInput.value = `Johar Pama Hembram! I would like to order custom stitching for "${designName}". Please let me know measurement requirements and delivery timing.`;
+      orderSection.scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('client-name').focus(), 600);
+    }
+
+    // Custom Stitching Inquiry Form Submission (WhatsApp 9566349519 & Email apamahembram84@gmail.com)
+    const stitchingForm = document.getElementById('custom-stitching-form');
+    const inquiryResultBox = document.getElementById('inquiry-result-box');
+    const inquirySummaryText = document.getElementById('inquiry-summary-text');
+    const directWhatsappSubmit = document.getElementById('direct-whatsapp-submit');
+    const directEmailSubmit = document.getElementById('direct-email-submit');
+
+    stitchingForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const clientName = document.getElementById('client-name').value.trim();
+      const clientPhone = document.getElementById('client-phone').value.trim();
+      const garmentType = document.getElementById('garment-category').value;
+      const deliveryDate = document.getElementById('delivery-date').value || 'Flexible / To be confirmed';
+      const measurementsNotes = document.getElementById('measurements-notes').value.trim();
+
+      const messageBody =
+        `Johar Pama Hembram (Apama Tailoring),\n` +
+        `New Custom Stitching Inquiry:\n` +
+        `• Name: ${clientName}\n` +
+        `• Phone: ${clientPhone}\n` +
+        `• Garment Type: ${garmentType}\n` +
+        `• Preferred Delivery Date: ${deliveryDate}\n` +
+        `• Measurements & Notes: ${measurementsNotes}`;
+
+      inquirySummaryText.textContent =
+        `Prepared order inquiry for ${garmentType} (${clientName} • ${clientPhone}). Choose WhatsApp or Email below to send directly to Pama Hembram.`;
+
+      directWhatsappSubmit.href = `https://wa.me/919566349519?text=${encodeURIComponent(messageBody)}`;
+      directEmailSubmit.href = `mailto:apamahembram84@gmail.com?subject=${encodeURIComponent('Custom Stitching Inquiry - ' + garmentType + ' (' + clientName + ')')}&body=${encodeURIComponent(messageBody)}`;
+
+      inquiryResultBox.classList.remove('hidden');
+      inquiryResultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      showToast('Inquiry ready! Click WhatsApp or Email to send.');
+    });
+
+    // Interactive Facebook & Instagram Connection Modal with localStorage
+    const socialModal = document.getElementById('social-modal');
+    const openSocialModalBtn = document.getElementById('open-social-modal-btn');
+    const closeSocialModalBtn = document.getElementById('close-social-modal-btn');
+    const cancelSocialModalBtn = document.getElementById('cancel-social-modal-btn');
+    const saveSocialModalBtn = document.getElementById('save-social-modal-btn');
+    const modalFbInput = document.getElementById('modal-fb-input');
+    const modalIgInput = document.getElementById('modal-ig-input');
+
+    const primaryFbLink = document.getElementById('primary-fb-link');
+    const primaryIgLink = document.getElementById('primary-ig-link');
+    const footerFbIcon = document.getElementById('footer-fb-icon');
+    const footerIgIcon = document.getElementById('footer-ig-icon');
+    const fbStatusText = document.getElementById('fb-status-text');
+    const igStatusText = document.getElementById('ig-status-text');
+
+    function loadSavedSocialUrls() {
+      try {
+        const savedFbUrl = localStorage.getItem('pama_tailoring_fb_url');
+        const savedIgUrl = localStorage.getItem('pama_tailoring_ig_url');
+        if (savedFbUrl) {
+          primaryFbLink.href = savedFbUrl;
+          footerFbIcon.href = savedFbUrl;
+          modalFbInput.value = savedFbUrl;
+          fbStatusText.textContent = 'Connected Facebook Page';
+        }
+        if (savedIgUrl) {
+          primaryIgLink.href = savedIgUrl;
+          footerIgIcon.href = savedIgUrl;
+          modalIgInput.value = savedIgUrl;
+          igStatusText.textContent = 'Connected Instagram';
+        }
+      } catch (err) {
+        // Fallback if localStorage is restricted
+      }
+    }
+
+    function openSocialModal() {
+      socialModal.classList.remove('hidden');
+      socialModal.classList.add('flex');
+    }
+
+    function closeSocialModal() {
+      socialModal.classList.add('hidden');
+      socialModal.classList.remove('flex');
+    }
+
+    openSocialModalBtn.addEventListener('click', openSocialModal);
+    closeSocialModalBtn.addEventListener('click', closeSocialModal);
+    cancelSocialModalBtn.addEventListener('click', closeSocialModal);
+    socialModal.addEventListener('click', (e) => {
+      if (e.target === socialModal) closeSocialModal();
+    });
+
+    saveSocialModalBtn.addEventListener('click', () => {
+      const fbUrl = modalFbInput.value.trim();
+      const igUrl = modalIgInput.value.trim();
+
+      try {
+        if (fbUrl) localStorage.setItem('pama_tailoring_fb_url', fbUrl);
+        if (igUrl) localStorage.setItem('pama_tailoring_ig_url', igUrl);
+      } catch (err) {
+        // Ignore storage errors
+      }
+
+      if (fbUrl) {
+        primaryFbLink.href = fbUrl;
+        footerFbIcon.href = fbUrl;
+        fbStatusText.textContent = 'Connected Facebook Page';
+      }
+      if (igUrl) {
+        primaryIgLink.href = igUrl;
+        footerIgIcon.href = igUrl;
+        igStatusText.textContent = 'Connected Instagram';
+      }
+
+      closeSocialModal();
+      showToast('Facebook & Instagram links saved!');
+      if (typeof activeQrPreset !== 'undefined' && (activeQrPreset === 'instagram' || activeQrPreset === 'facebook')) {
+        applyQrPreset(activeQrPreset);
+      }
+    });
+
+    // Helper for reliable clipboard copying inside iframes
+    function copyTextToClipboard(textToCopy, successMessage) {
+      const tempTextarea = document.createElement('textarea');
+      tempTextarea.value = textToCopy;
+      tempTextarea.style.position = 'fixed';
+      tempTextarea.style.opacity = '0';
+      document.body.appendChild(tempTextarea);
+      tempTextarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMessage);
+      } catch (err) {
+        showToast('Unable to copy automatically.');
+      }
+      document.body.removeChild(tempTextarea);
+    }
+
+    // One-Click Copy Contact Card (using document.execCommand('copy') for iFrame compatibility)
+    document.getElementById('copy-contact-btn').addEventListener('click', () => {
+      const contactSummary =
+        `JOHAR! Pama Hembram (Apama Tailoring)\n` +
+        `Specialist in Ladies Dress, Baby Dress, Blouses, Salwars, Kurtis & School Uniforms\n` +
+        `Location: Ayanavaram, Chennai-23 (Since 2015)\n` +
+        `Phone / WhatsApp: 9566349519\n` +
+        `Email: apamahembram84@gmail.com`;
+
+      copyTextToClipboard(contactSummary, 'Contact card copied to clipboard!');
+    });
+
+    // One-Click Share Portfolio Button
+    document.getElementById('share-portfolio-btn').addEventListener('click', () => {
+      const shareText = `JOHAR! Check out Pama Hembram — Apama Tailoring in Ayanavaram, Chennai-23 (WhatsApp: 9566349519 | Email: apamahembram84@gmail.com)`;
+      if (navigator.share) {
+        navigator.share({
+          title: 'Pama Hembram | Apama Tailoring',
+          text: shareText,
+          url: window.location.href
+        }).catch(() => {});
+      } else {
+        copyTextToClipboard(`${shareText} — ${window.location.href}`, 'Portfolio link copied to share!');
+      }
+    });
+
+    loadSavedSocialUrls();
+
+    // =========================================================
+    // BUILT-IN QR CODE GENERATOR LOGIC
+    // =========================================================
+    const qrUrlInput = document.getElementById('qr-url-input');
+    const qrLabelInput = document.getElementById('qr-label-input');
+    const qrCardSubtitlePreview = document.getElementById('qr-card-subtitle-preview');
+    const shopQrCanvas = document.getElementById('shop-qr-canvas');
+    const qrFallbackBox = document.getElementById('qr-fallback-box');
+    const qrFallbackText = document.getElementById('qr-fallback-text');
+    const qrPresetButtons = document.querySelectorAll('.qr-preset-btn');
+    const qrColorButtons = document.querySelectorAll('.qr-color-btn');
+
+    let activeQrPreset = 'portfolio';
+    let activeQrColor = '#7A1C34';
+    let qrInstance = null;
+
+    function getDefaultPortfolioUrl() {
+      const currentHref = window.location.href;
+      if (currentHref && currentHref.startsWith('http') && !currentHref.includes('about:srcdoc')) {
+        return currentHref.split('#')[0];
+      }
+      return 'https://apama-tailoring.netlify.app';
+    }
+
+    function getPresetDestinationUrl(presetKey) {
+      let savedFb = 'https://www.facebook.com/search/top?q=Apama%27s%20Unique%20Life';
+      let savedIg = 'https://www.instagram.com/';
+      try {
+        savedFb = localStorage.getItem('pama_tailoring_fb_url') || savedFb;
+        savedIg = localStorage.getItem('pama_tailoring_ig_url') || savedIg;
+      } catch (e) {}
+
+      switch (presetKey) {
+        case 'portfolio':
+          return getDefaultPortfolioUrl();
+        case 'whatsapp':
+          return 'https://wa.me/919566349519?text=Johar%20Pama%20Hembram!%20I%20would%20like%20to%20place%20a%20custom%20stitching%20order.';
+        case 'instagram':
+          return savedIg;
+        case 'facebook':
+          return savedFb;
+        case 'custom':
+        default:
+          return qrUrlInput.value.trim() || getDefaultPortfolioUrl();
+      }
+    }
+
+    function renderShopQrCode() {
+      const encodedValue = qrUrlInput.value.trim() || getDefaultPortfolioUrl();
+      const subtitleText = qrLabelInput.value.trim() || 'Scan to Order — Apama Tailoring (Pama Hembram)';
+      qrCardSubtitlePreview.textContent = subtitleText;
+
+      if (typeof QRious !== 'undefined') {
+        shopQrCanvas.classList.remove('hidden');
+        qrFallbackBox.classList.add('hidden');
+        if (!qrInstance) {
+          qrInstance = new QRious({
+            element: shopQrCanvas,
+            value: encodedValue,
+            size: 320,
+            level: 'H',
+            foreground: activeQrColor,
+            background: '#FFFFFF'
+          });
+        } else {
+          qrInstance.value = encodedValue;
+          qrInstance.foreground = activeQrColor;
+        }
+      } else {
+        // Clean fallback if offline
+        shopQrCanvas.classList.add('hidden');
+        qrFallbackBox.classList.remove('hidden');
+        qrFallbackText.textContent = encodedValue;
+      }
+    }
+
+    function applyQrPreset(presetKey) {
+      activeQrPreset = presetKey;
+      qrPresetButtons.forEach(btn => {
+        if (btn.getAttribute('data-qr-preset') === presetKey) {
+          btn.classList.add('active', 'bg-maroon', 'text-white', 'shadow-sm');
+          btn.classList.remove('bg-cream', 'text-ink', 'border', 'border-maroon/15');
+        } else {
+          btn.classList.remove('active', 'bg-maroon', 'text-white', 'shadow-sm');
+          btn.classList.add('bg-cream', 'text-ink', 'border', 'border-maroon/15');
+        }
+      });
+
+      if (presetKey !== 'custom') {
+        qrUrlInput.value = getPresetDestinationUrl(presetKey);
+      } else {
+        qrUrlInput.focus();
+      }
+      renderShopQrCode();
+    }
+
+    qrPresetButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        applyQrPreset(btn.getAttribute('data-qr-preset'));
+      });
+    });
+
+    qrColorButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeQrColor = btn.getAttribute('data-qr-color');
+        qrColorButtons.forEach(b => {
+          b.classList.remove('active', 'border-2', 'border-maroon');
+          b.classList.add('border', 'border-maroon/15');
+        });
+        btn.classList.add('active', 'border-2', 'border-maroon');
+        btn.classList.remove('border', 'border-maroon/15');
+        renderShopQrCode();
+      });
+    });
+
+    qrUrlInput.addEventListener('input', () => {
+      if (activeQrPreset !== 'custom') {
+        activeQrPreset = 'custom';
+        qrPresetButtons.forEach(btn => {
+          if (btn.getAttribute('data-qr-preset') === 'custom') {
+            btn.classList.add('active', 'bg-maroon', 'text-white', 'shadow-sm');
+            btn.classList.remove('bg-cream', 'text-ink', 'border', 'border-maroon/15');
+          } else {
+            btn.classList.remove('active', 'bg-maroon', 'text-white', 'shadow-sm');
+            btn.classList.add('bg-cream', 'text-ink', 'border', 'border-maroon/15');
+          }
+        });
+      }
+      renderShopQrCode();
+    });
+
+    qrLabelInput.addEventListener('input', renderShopQrCode);
+
+    // Copy QR Link buttons
+    document.getElementById('qr-copy-link-btn').addEventListener('click', () => {
+      copyTextToClipboard(qrUrlInput.value.trim(), 'QR link copied to clipboard!');
+    });
+    document.getElementById('qr-copy-full-btn').addEventListener('click', () => {
+      copyTextToClipboard(qrUrlInput.value.trim(), 'QR link copied to clipboard!');
+    });
+
+    // Helper to build a high-resolution printable/downloadable shop QR card canvas
+    function buildBrandedQrCardDataUrl() {
+      const exportCanvas = document.createElement('canvas');
+      exportCanvas.width = 720;
+      exportCanvas.height = 940;
+      const ctx = exportCanvas.getContext('2d');
+
+      // Warm cream card background
+      ctx.fillStyle = '#FDF9F2';
+      ctx.fillRect(0, 0, exportCanvas.width, exportCanvas.height);
+
+      // Decorative Gold & Maroon Outer Borders
+      ctx.strokeStyle = '#D4AF37';
+      ctx.lineWidth = 12;
+      ctx.strokeRect(24, 24, exportCanvas.width - 48, exportCanvas.height - 48);
+
+      ctx.strokeStyle = '#6E1423';
+      ctx.lineWidth = 4;
+      ctx.strokeRect(42, 42, exportCanvas.width - 84, exportCanvas.height - 84);
+
+      // Top "JOHAR" Badge
+      ctx.fillStyle = '#6E1423';
+      ctx.beginPath();
+      ctx.roundRect(245, 72, 230, 42, 21);
+      ctx.fill();
+
+      ctx.fillStyle = '#D4AF37';
+      ctx.font = 'bold 18px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('"JOHAR" • SINCE 2015', 360, 99);
+
+      // Shop Title & Tailor Name
+      ctx.fillStyle = '#6E1423';
+      ctx.font = 'bold 46px Georgia, serif';
+      ctx.fillText('Apama Tailoring', 360, 168);
+
+      ctx.fillStyle = '#24191C';
+      ctx.font = 'bold 22px sans-serif';
+      ctx.fillText('Pama Hembram • Ayanavaram, Chennai-23', 360, 206);
+
+      // White QR Frame Box
+      ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath();
+      ctx.roundRect(150, 240, 420, 420, 28);
+      ctx.fill();
+      ctx.strokeStyle = '#D4AF37';
+      ctx.lineWidth = 4;
+      ctx.stroke();
+
+      // Draw QR Code inside white box
+      if (shopQrCanvas && shopQrCanvas.width > 0) {
+        ctx.drawImage(shopQrCanvas, 180, 270, 360, 360);
+      }
+
+      // Custom Subtitle Text
+      const subtitleText = qrLabelInput.value.trim() || 'Scan to Order — Apama Tailoring (Pama Hembram)';
+      ctx.fillStyle = '#24191C';
+      ctx.font = 'bold 22px sans-serif';
+      const maxLineWidth = 580;
+      if (ctx.measureText(subtitleText).width <= maxLineWidth) {
+        ctx.fillText(subtitleText, 360, 722);
+      } else {
+        const midpoint = Math.floor(subtitleText.length / 2);
+        const splitIdx = subtitleText.lastIndexOf(' ', midpoint) > 0 ? subtitleText.lastIndexOf(' ', midpoint) : midpoint;
+        ctx.fillText(subtitleText.slice(0, splitIdx).trim(), 360, 712);
+        ctx.fillText(subtitleText.slice(splitIdx).trim(), 360, 742);
+      }
+
+      // Phone / WhatsApp Pill
+      ctx.fillStyle = '#115E3B';
+      ctx.beginPath();
+      ctx.roundRect(185, 775, 350, 50, 25);
+      ctx.fill();
+
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = 'bold 22px sans-serif';
+      ctx.fillText('WhatsApp / Call: 9566349519', 360, 807);
+
+      // Email Footer
+      ctx.fillStyle = '#57494C';
+      ctx.font = '18px sans-serif';
+      ctx.fillText('apamahembram84@gmail.com', 360, 862);
+
+      return exportCanvas.toDataURL('image/png');
+    }
+
+    // Download High-Resolution PNG Card
+    document.getElementById('qr-download-png-btn').addEventListener('click', () => {
+      try {
+        const dataUrl = buildBrandedQrCardDataUrl();
+        const downloadLink = document.createElement('a');
+        downloadLink.href = dataUrl;
+        downloadLink.download = `Apama-Tailoring-QR-${activeQrPreset}.png`;
+        document.body.appendChild(downloadLink);
+        downloadLink.click();
+        document.body.removeChild(downloadLink);
+        showToast('Branded QR card downloaded as PNG!');
+      } catch (err) {
+        showToast('Unable to export PNG in this browser.');
+      }
+    });
+
+    // Print Shop Card in Clean Print Window
+    document.getElementById('qr-print-card-btn').addEventListener('click', () => {
+      try {
+        const dataUrl = buildBrandedQrCardDataUrl();
+        const printWin = window.open('', '_blank', 'width=800,height=950');
+        if (!printWin) {
+          showToast('Please allow pop-ups to open the print preview.');
+          return;
+        }
+        printWin.document.write(`
+          <!DOCTYPE html>
+          <html>
+          <head>
+            <title>Print Shop QR Card — Apama Tailoring</title>
+            <style>
+              body { margin: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; background: #fff; }
+              img { max-width: 420px; width: 100%; height: auto; }
+              @media print { body { margin: 0; } img { max-width: 380px; } }
+            </style>
+          </head>
+          <body>
+            <img src="${dataUrl}" alt="Apama Tailoring QR Card" onload="window.print();" />
+          </body>
+          </html>
+        `);
+        printWin.document.close();
+      } catch (err) {
+        showToast('Unable to open print preview.');
+      }
+    });
+
+    // Initialize QR Generator on load
+    applyQrPreset('portfolio');
+
+    // =========================================================
+    // ONE-TAP MOBILE DOWNLOAD (CLEAN STANDALONE index.html)
+    // =========================================================
+    function downloadCleanPortfolioHtml() {
+      try {
+        // Clone the live DOM so saved Facebook/Instagram hrefs are baked into the exported file
+        const docClone = document.documentElement.cloneNode(true);
+
+        // Remove temporary preview/export helper elements so customers see a clean website
+        docClone.querySelectorAll('[data-export-exclude="true"]').forEach(el => el.remove());
+
+        // Reset toast notification visibility in exported clone
+        const clonedToast = docClone.getElementById('toast-notification');
+        if (clonedToast) {
+          clonedToast.classList.add('hidden', 'translate-y-2', 'opacity-0');
+        }
+
+        // Remove the export helper function script block tail if desired, or keep clean HTML output
+        const serializedHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const htmlBlob = new Blob([serializedHtml], { type: 'text/html;charset=utf-8' });
+        const blobUrl = URL.createObjectURL(htmlBlob);
+
+        const tempDownloadLink = document.createElement('a');
+        tempDownloadLink.href = blobUrl;
+        tempDownloadLink.download = 'index.html';
+        tempDownloadLink.style.display = 'none';
+        document.body.appendChild(tempDownloadLink);
+        tempDownloadLink.click();
+
+        setTimeout(() => {
+          document.body.removeChild(tempDownloadLink);
+          URL.revokeObjectURL(blobUrl);
+        }, 500);
+
+        showToast("index.html saved to your phone's Downloads folder!");
+      } catch (err) {
+        showToast('Could not download automatically. Please use your browser Save option.');
+      }
+    }
+  </script>
+</body>
+</html>
